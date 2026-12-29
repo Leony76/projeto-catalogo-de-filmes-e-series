@@ -49,7 +49,7 @@ const Layout = (props:Props): React.JSX.Element => {
 
       <View style={styles.footer_container}>
         <Text style={styles.footer_copyright_paragraph}>
-          &copy; 2026 Hàghábêóh Team. Todos os direitos reservados. 
+          &copy; 2026 Leony Leandro Barros. Todos os direitos reservados. 
         </Text>
       </View>
     </View>

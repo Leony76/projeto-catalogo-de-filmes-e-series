@@ -90,17 +90,16 @@ class TitleService {
 
 
   static async removeFromFavorites(db, id) {
-
     const exists = db
       .get("favorites")
-      .find({ movies_series_id: id })
+      .find({ title_id: id })
       .value()
     ;
 
     if (!exists) return 'ALREADY_UNFAVORITED';
 
-     db.get("favorites")
-      .remove({ movies_series_id: id })
+    db.get("favorites")
+      .remove({ title_id: id })
       .write()
     ;
 

@@ -1,6 +1,15 @@
 {
   "$schema": "./node_modules/json-server/schema.json",
-  "favorites": [],
+  "favorites": [
+    {
+      "id": "1798566862513",
+      "title_id": "2"
+    },
+    {
+      "id": "1798567419324",
+      "title_id": "1780145577725"
+    }
+  ],
   "titles": [
     {
       "id": "1",
