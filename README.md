@@ -73,25 +73,18 @@ A interface utiliza uma identidade visual baseada em tons de ciano, amarelo e co
 
 Apresenta os filmes e séries cadastrados em cartões contendo seus respectivos posters, nomes, gêneros e um botão para consultar mais informações.
 
-![Tela principal do catálogo](docs/images/catalogo.png)
-
 ### ℹ️ Detalhes do Título
 
 Exibe informações individuais de um filme ou série, incluindo poster, gêneros e ano de lançamento. Também disponibiliza as opções de favoritar e excluir o título.
-
-![Detalhes do filme ou série](docs/images/detalhes.png)
 
 ### 🔍 Filtros
 
 Disponibiliza opções para filtrar os favoritos e ordenar os títulos por nome, gênero ou ano de lançamento.
 
-![Opções de filtragem](docs/images/filtros.png)
-
 ### ➕ Cadastro de Novo Título
 
 Permite cadastrar filmes e séries por meio do envio de um poster ou da utilização de uma URL de imagem, além do preenchimento das informações do conteúdo.
 
-![Cadastro de filme ou série](docs/images/cadastro.png)
 
 ## 🛠️ Tecnologias Utilizadas
 
